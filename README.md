@@ -4,7 +4,7 @@ Data and Business Analyst (fresher) who analyses Indian fintech data with SQL, P
 
 ### 🔭 What I'm Working On
 
-- 🎯 **Current:** Looking for Data / Business Analyst roles in fintech in Pune and Hyderabad
+- 🎯 **Current:** Looking for Data / Business Analyst roles in fintech and BFSI
 - 📊 **Recent:** Finished two public analysis projects on NPCI UPI payments and AMFI mutual fund SIPs, each with a README, memo and Power BI report
 - 🧭 **Focus:** Sharpening SQL (joins, window functions) and building a Power BI report for the UPI project
 
@@ -34,3 +34,5 @@ Python · SciPy · Power BI · AMFI data
 ### 🤝 Let's Connect
 
 [LinkedIn](https://www.linkedin.com/in/divya-31-kapse/) · [Portfolio](https://kapsedivya31.github.io) · divyakapse31@gmail.com
+
+*Open to Data / Business Analyst roles in fintech and BFSI. 📈*
