@@ -34,5 +34,3 @@ Python · SciPy · Power BI · AMFI data
 ### 🤝 Let's Connect
 
 [LinkedIn](https://www.linkedin.com/in/divya-31-kapse/) · [Portfolio](https://kapsedivya31.github.io) · divyakapse31@gmail.com
-
-*Open to relocating to Pune or Hyderabad. 📈*
